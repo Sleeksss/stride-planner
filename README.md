@@ -7,8 +7,9 @@ Stride is a project and task planner designed to make it easier to see what matt
 ## Features
 
 - Create, edit, and delete projects and tasks, with notes, due dates, and priority levels.
-- Organize work on a three-column Kanban board; drag cards or use the accessible status menu.
-- Filter by project and priority, search task names and notes, and see progress and overdue counts.
+- Organize work on a three-column Kanban board; drag cards or use the accessible status menu. Switch to a list view and sort tasks by due date, priority, or name.
+- Add searchable tags and interactive checklists to break tasks into smaller steps.
+- Filter by project and priority, search task names, notes, tags, and checklist steps, and see progress and overdue counts.
 - Save automatically in browser storage; export and import JSON backups.
 - Start with example projects and customize them or delete them.
 
